@@ -4,33 +4,34 @@ Una **imagen** es una representación visual de un objeto, escena o fenómeno ca
 
 ### Representación matemática de una imagen
 
-En el ámbito del procesamiento de imágenes, una imagen se modela matemáticamente como una **función bidimensional** \( f(x, y) \), donde:
+En el ámbito del procesamiento de imágenes, una imagen se modela matemáticamente como una **función bidimensional** $\ f(x, y)\$, donde:
 
-- \( x \) e \( y \) son las coordenadas espaciales que representan la posición de un píxel en la imagen.
-- \( f(x, y) \) es el valor de intensidad o color en el punto \( (x, y) \).
+- $\ x\$ e $\ y\$ son las coordenadas espaciales que representan la posición de un píxel en la imagen.
+- $\ f(x, y)\$ es el valor de intensidad o color en el punto $\ (x, y)\$.
 
 #### 1. **Imagen en escala de grises**:
-   - En una imagen en escala de grises, \( f(x, y) \) representa la intensidad de luz en el punto \( (x, y) \).
+   - En una imagen en escala de grises, $\ f(x, y)\$ representa la intensidad de luz en el punto $\ (x, y) \$.
    - Matemáticamente, se expresa como:
-     \[
+     $\[
      f(x, y) \in [0, L-1]
-     \]
+     \]$
      Donde:
-     - \( L \) es el número de niveles de intensidad (por ejemplo, 256 niveles para una imagen de 8 bits, donde \( L = 256 \)).
-     - \( f(x, y) = 0 \) representa el negro (ausencia de luz).
-     - \( f(x, y) = L-1 \) representa el blanco (máxima intensidad de luz).
+     - $\ L\$ es el número de niveles de intensidad (por ejemplo, 256 niveles para una imagen de 8 bits, donde $\( L = 256 \))$.
+     - $\ f(x, y) = 0\$ representa el negro (ausencia de luz).
+     - $\ f(x, y) = L-1\$ representa el blanco (máxima intensidad de luz).
 
 #### 2. **Imagen en color**:
-   - Una imagen en color se representa como una combinación de tres funciones \( f_R(x, y) \), \( f_G(x, y) \), y \( f_B(x, y) \), que corresponden a los canales de color **rojo**, **verde** y **azul** (modelo RGB).
+   - Una imagen en color se representa como una combinación de tres funciones $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$, que corresponden a los canales de color **rojo**, **verde** y **azul** (modelo RGB).
    - Matemáticamente, se expresa como:
-     \[
-     f(x, y) = \begin{bmatrix} f_R(x, y) \\ f_G(x, y) \\ f_B(x, y) \end{bmatrix}
-     \]
-     Donde cada canal \( f_R(x, y) \), \( f_G(x, y) \), y \( f_B(x, y) \) tiene valores en el rango \( [0, L-1] \).
+     $$
+     f(x, y) = \ begin{bmatrix} 
+f_R(x, y) \\ f_G(x, y) \\ f_B(x, y) \end{bmatrix}
+     \ $$
+     Donde cada canal $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$ tiene valores en el rango $\ [0, L-1]\$.
 
 #### 3. **Imagen digital**:
-   - En una imagen digital, la función \( f(x, y) \) se discretiza en una matriz de píxeles.
-   - Si la imagen tiene un tamaño \( M \times N \) (donde \( M \) es el número de filas y \( N \) el número de columnas), se representa como una matriz:
+   - En una imagen digital, la función $\ f(x, y)\$ se discretiza en una matriz de píxeles.
+   - Si la imagen tiene un tamaño $\ M \$ $\times N\$ (donde \( M \) es el número de filas y \( N \) el número de columnas), se representa como una matriz:
      \[
      I = \begin{bmatrix}
      f(0, 0) & f(0, 1) & \cdots & f(0, N-1) \\
