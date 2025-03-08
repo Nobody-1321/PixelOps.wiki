@@ -4,4 +4,4 @@
 
 ## Español.
 #### como funciona.
-- [introducción](introducción)
+- [introducción](introducción.)
