@@ -1,7 +1,9 @@
 ## English.
 #### how it works.
 - [Introduction](Introduction.)
+- [what is a image?](An_image.)
 
 ## Español.
 #### como funciona.
 - [Introducción](Introducción.)
+- [Que es una imagen?](Una_imagen.)
