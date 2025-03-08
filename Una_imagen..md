@@ -22,23 +22,41 @@ En el ámbito del procesamiento de imágenes, una imagen se modela matemáticame
 
 #### 2. **Imagen en color**:
    - Una imagen en color se representa como una combinación de tres funciones $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$, que corresponden a los canales de color **rojo**, **verde** y **azul** (modelo RGB).
-   - Matemáticamente, se expresa como:
-![Representación matemática de una imagen en color](ruta_de_la_imagen.png)
+   - Matemáticamente, se expresa como:  
 
-     Donde cada canal $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$ tiene valores en el rango $\ [0, L-1]\$.
+<div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/wiki_img/math_img_1.jpg" alt="Representación matemática de una imagen en color">
+</div>
+     
+<div align="center">
+
+  Donde cada canal $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$ tiene valores en el rango $\ [0, L-1] \$.
+
+</div>
+
+<div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/wiki_img/math_img_1.jpg" alt="Representación matemática de una imagen en color">
+</div>
 
 #### 3. **Imagen digital**:
    - En una imagen digital, la función $\ f(x, y)\$ se discretiza en una matriz de píxeles.
-   - Si la imagen tiene un tamaño $\ M \$ $\times N\$ (donde \( M \) es el número de filas y \( N \) el número de columnas), se representa como una matriz:
-     \[
-     I = \begin{bmatrix}
-     f(0, 0) & f(0, 1) & \cdots & f(0, N-1) \\
-     f(1, 0) & f(1, 1) & \cdots & f(1, N-1) \\
-     \vdots & \vdots & \ddots & \vdots \\
-     f(M-1, 0) & f(M-1, 1) & \cdots & f(M-1, N-1)
-     \end{bmatrix}
-     \]
-   - Cada elemento \( f(i, j) \) de la matriz corresponde al valor de intensidad o color en la posición \( (i, j) \).
+   - Si la imagen tiene un tamaño $\ M\$ $\ times\$ $\ N\$ (donde $\ M\$ es el número de filas y $\ N\$ el número de columnas), se representa como una matriz:
+
+     <div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/wiki_img/math_img_2.jpg" alt="Representación matemática de una imagen en color">
+</div>
+
+<div align="center">
+
+   Cada elemento $\ f(i, j)\$ de la matriz corresponde al valor de intensidad o color en la posición $\ (i, j)\$.
+
+</div>
+
+<div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/lena.jpg" 
+       alt="Representación matemática de una imagen en color" 
+       width="300px" height="300px">
+</div>
 
 #### 4. **Imagen en 3D**:
    - Para imágenes tridimensionales (como en tomografías o resonancias magnéticas), se añade una tercera coordenada \( z \), y la imagen se representa como una función \( f(x, y, z) \).
