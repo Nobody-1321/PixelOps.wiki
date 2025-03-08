@@ -23,10 +23,8 @@ En el ámbito del procesamiento de imágenes, una imagen se modela matemáticame
 #### 2. **Imagen en color**:
    - Una imagen en color se representa como una combinación de tres funciones $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$, que corresponden a los canales de color **rojo**, **verde** y **azul** (modelo RGB).
    - Matemáticamente, se expresa como:
-     $$
-     f(x, y) = \ begin{bmatrix} 
-f_R(x, y) \\ f_G(x, y) \\ f_B(x, y) \end{bmatrix}
-     \ $$
+![Representación matemática de una imagen en color](ruta_de_la_imagen.png)
+
      Donde cada canal $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$ tiene valores en el rango $\ [0, L-1]\$.
 
 #### 3. **Imagen digital**:
