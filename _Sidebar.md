@@ -1,7 +1,7 @@
 ## English.
 #### how it works.
-
+- [Introduction](Introduction.)
 
 ## Español.
 #### como funciona.
-- [introducción](introducción.)
+- [Introducción](Introducción.)
