@@ -20,6 +20,22 @@ En el ámbito del procesamiento de imágenes, una imagen se modela matemáticame
      - $\ f(x, y) = 0\$ representa el negro (ausencia de luz).
      - $\ f(x, y) = L-1\$ representa el blanco (máxima intensidad de luz).
 
+<div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/lena_gray.jpg" 
+       alt="Representación de una imagen en escala de grises " 
+       width="300px" height="300px">
+</div>
+
+<div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/wiki_img/math_img_4.jpg" alt="Tipos">
+</div>
+
+<div align="center">
+
+  Tipos comunes en una imagen. 
+
+</div>
+
 #### 2. **Imagen en color**:
    - Una imagen en color se representa como una combinación de tres funciones $\ f_R(x, y)\$, $\ f_G(x, y)\$, y $\ f_B(x, y)\$, que corresponden a los canales de color **rojo**, **verde** y **azul** (modelo RGB).
    - Matemáticamente, se expresa como:  
@@ -35,7 +51,9 @@ En el ámbito del procesamiento de imágenes, una imagen se modela matemáticame
 </div>
 
 <div align="center">
-  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/wiki_img/math_img_1.jpg" alt="Representación matemática de una imagen en color">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/lena.jpg" 
+       alt="Representación matemática de una imagen en color" 
+       width="300px" height="300px">
 </div>
 
 #### 3. **Imagen digital**:
@@ -60,22 +78,21 @@ En el ámbito del procesamiento de imágenes, una imagen se modela matemáticame
 
 #### 4. **Imagen en 3D**:
    - Para imágenes tridimensionales (como en tomografías o resonancias magnéticas), se añade una tercera coordenada \( z \), y la imagen se representa como una función \( f(x, y, z) \).
+<div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/lena.jpg" 
+       alt="Representación matemática de una imagen en color" 
+       width="300px" height="300px">
+</div>
 
 ### Ejemplo práctico
 Supongamos una imagen en escala de grises de 3x3 píxeles con 8 bits de profundidad (256 niveles de intensidad). Su representación matricial podría ser:
 
-\[
-I = \begin{bmatrix}
-50 & 100 & 150 \\
-200 & 25 & 75 \\
-0 & 255 & 100
-\end{bmatrix}
-\]
+<div align="center">
+  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/wiki_img/math_img_3.jpg" alt="Representación matemática de una imagen en color">
+</div>
 
-- Aquí, \( f(0, 0) = 50 \) representa un píxel oscuro en la esquina superior izquierda.
-- \( f(2, 1) = 255 \) representa un píxel blanco en la tercera fila y segunda columna.
+- Aquí, $\ f(0, 0) = 50\$ representa un píxel oscuro en la esquina superior izquierda.
+- $\ f(2, 1) = 255\$ representa un píxel blanco en la tercera fila y segunda columna.
 
 ### Resumen
-Una imagen es una función matemática \( f(x, y) \) que mapea coordenadas espaciales a valores de intensidad o color. En el mundo digital, esta función se discretiza en una matriz de píxeles, lo que permite su procesamiento y análisis mediante algoritmos computacionales. Esta representación es la base para todas las operaciones en el procesamiento de imágenes.
-
-Si necesitas más detalles o ejemplos, ¡no dudes en preguntar! 😊
+Una imagen es una función matemática $\ f(x, y)\$ que mapea coordenadas espaciales a valores de intensidad o color. En el mundo digital, esta función se discretiza en una matriz de píxeles, lo que permite su procesamiento y análisis mediante algoritmos computacionales. Esta representación es la base para todas las operaciones en el procesamiento de imágenes.
