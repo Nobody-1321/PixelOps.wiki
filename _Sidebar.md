@@ -7,3 +7,4 @@
 #### como funciona.
 - [Introducción](Introducción.)
 - [Que es una imagen?](Una_imagen.)
+- [escala de grises](Imagen_gris.)
