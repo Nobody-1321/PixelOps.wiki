@@ -77,9 +77,9 @@ En el ámbito del procesamiento de imágenes, una imagen se modela matemáticame
 </div>
 
 #### 4. **Imagen en 3D**:
-   - Para imágenes tridimensionales (como en tomografías o resonancias magnéticas), se añade una tercera coordenada \( z \), y la imagen se representa como una función \( f(x, y, z) \).
+   - Para imágenes tridimensionales (como en tomografías o resonancias magnéticas), se añade una tercera coordenada \( z \), y la imagen se representa como una función $\ f(x, y, z)\$.
 <div align="center">
-  <img src="https://github.com/Nobody-1321/image-processing-examples/blob/master/src/img_data/lena.jpg" 
+  <img src="https://github.com/Nobody-1321/Learn-Image-Processing/blob/master/src/img_data/wiki_img/math_img_6.jpg" 
        alt="Representación matemática de una imagen en color" 
        width="300px" height="300px">
 </div>
