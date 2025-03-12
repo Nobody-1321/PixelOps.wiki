@@ -21,7 +21,7 @@ def BgrToGray(img):
     return gray_img.astype(np.uint8)   
 ```
 
-3. **Programa de referencia**: `gray_sacle.py`.
+3. **Programa de referencia**: `gray_scale.py`.
 
 ---
 
