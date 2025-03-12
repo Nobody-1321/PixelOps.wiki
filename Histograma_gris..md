@@ -51,9 +51,13 @@ Al finalizar este proceso, cada posición en el arreglo contiene la cantidad de 
 #### Histograma Normalizado  
 Para obtener el **histograma normalizado**, cada valor del histograma se divide entre el número total de píxeles en la imagen:  
 
-<div align="center">
-$\ [h_n(i) = \frac{h(i)}{N}]\$
-</div>
+
+
+$$
+\ h_n(i) = \frac{h(i)}{N}\
+$$
+
+
 
 donde $\ N = \text{ancho} \times \text{alto}\$ es el número total de píxeles.  
 
@@ -65,11 +69,17 @@ donde $\ N = \text{ancho} \times \text{alto}\$ es el número total de píxeles.
 </div>
 
 
-El histograma normalizado representa la **función de densidad de probabilidad (PDF)** de los niveles de gris en la imagen. Es decir, cada valor \( h_n(i) \) indica la probabilidad de que un píxel seleccionado al azar tenga el nivel de gris \( i \).  
+El histograma normalizado representa la **función de densidad de probabilidad (PDF)** de los niveles de gris en la imagen. Es decir, cada valor $\ h_n(i)\$ indica la probabilidad de que un píxel seleccionado al azar tenga el nivel de gris $\ i\$.  
 
-\[
+<div align="center">
+
+
+$$
 \sum_{i=0}^{255} h_n(i) = 1
-\]
+$$
+
+
+</div>
 
 A diferencia del histograma original, cuyos valores son enteros, el histograma normalizado contiene valores en punto flotante.
 
@@ -80,7 +90,7 @@ Los histogramas de niveles de gris permiten visualizar fácilmente las propiedad
 #### Luminosidad de la Imagen  
 - **Imagen oscura:** Si la imagen es demasiado oscura, la mayoría de los valores del histograma estarán concentrados en los niveles de gris bajos (cercanos a 0). Esto significa que la imagen tiene muchos píxeles negros o de tonos muy oscuros.  
 - **Imagen brillante:** Si la imagen es demasiado brillante, los valores del histograma estarán concentrados en los niveles de gris altos (cercanos a 255), lo que indica que predominan los píxeles blancos o de tonos claros.  
-- **Imagen sobreexpuesta:** Cuando una imagen está sobreexpuesta, una gran cantidad de píxeles alcanzan el valor máximo de intensidad (255), lo que se refleja como un **pico pronunciado en el histograma en \( h(255) \)**.  
+- **Imagen sobreexpuesta:** Cuando una imagen está sobreexpuesta, una gran cantidad de píxeles alcanzan el valor máximo de intensidad (255), lo que se refleja como un **pico pronunciado en el histograma en $\ h(255)\$**.  
 
 
 <div align="center">
