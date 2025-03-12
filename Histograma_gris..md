@@ -1,21 +1,38 @@
-### Histograma en Escala de Grises  
+# Histograma de una imagen.
 
-Un **histograma** es una técnica sencilla pero poderosa para analizar las estadísticas de cualquier tipo de datos. Consiste en dividir el espacio donde residen los datos en **bins** (intervalos) y registrar la cantidad de ocurrencias en cada uno.  
+Un **histograma** es una representación gráfica de la distribución de frecuencias de una, dos o tres variables. Se presenta en forma de barras, donde la superficie de cada una es proporcional a la frecuencia de los valores representados. Calcular el histograma de un conjunto de datos ayuda al análisis estadístico de los mismos.
 
+### Histograma de una imagen RGB
+
+El cálculo del histograma en una imagen de tres canales, como una imagen en color (RGB), implica analizar la distribución de intensidades de cada canal por separado: rojo, verde y azul. Para cada canal, se divide el rango de valores de intensidad (generalmente de 0 a 255) en **bins** (intervalos) y se cuenta la frecuencia de píxeles que caen en cada uno. Esto genera tres histogramas individuales, uno por canal, que permiten entender la distribución de colores y brillo en la imagen. Esta información es útil para tareas como ajustes de contraste, balance de color o análisis de características visuales.
+
+<div align="center">
+
+  <img src="https://github.com/Nobody-1321/Learn-Image-Processing/blob/master/src/img_data/wiki_img/histogram_fig_1.png" 
+       alt="Representación de una imagen en escala de grises " 
+       width="400px" height="400px">
+</div>
+
+
+### Histograma de una imagen en escala de grises.
 En el caso de las imágenes en **escala de grises**, el histograma representa la distribución de niveles de intensidad de la imagen. Los niveles de gris en una imagen digital están definidos en un conjunto discreto de valores que van de **0 a 255**, donde:  
+
 - **0** representa el negro absoluto.  
 - **255** representa el blanco absoluto.  
 - Los valores intermedios corresponden a distintos tonos de gris.  
 
-El **histograma de niveles de gris** es un **arreglo unidimensional** de 256 posiciones, donde cada posición almacena la cantidad de píxeles que tienen un determinado nivel de gris. Formalmente, si \( n_i \) representa el número de píxeles con nivel de gris \( i \), el histograma \( h(i) \) se define como:  
+El **histograma de niveles de gris** es un **arreglo unidimensional** de 256 posiciones, donde cada posición almacena la cantidad de píxeles que tienen un determinado nivel de gris. Formalmente, si $\ n_i\$ representa el número de píxeles con nivel de gris $\ i\$, el histograma $\ h(i)\$ se define como:  
 
-\[
-h(i) = n_i, \quad i \in [0, 255]
-\]
+<div align="center">
 
-Este histograma actúa como un **resumen de la imagen**, ya que captura **qué niveles de gris están presentes**, pero **no dónde aparecen** en la imagen. En otras palabras, **toda la información espacial se pierde**.  
+****$\ h(i) = n_i,\quad i \in [0, 255]\$****
 
-#### Cálculo del Histograma  
+</div>
+
+Este histograma actúa como un **resumen de la imagen**, ya que captura **qué niveles de gris están presentes**.
+
+#### Cálculo del Histograma.
+
 El cálculo del histograma es un proceso directo:  
 1. Se inicializa un arreglo de 256 posiciones en **cero**.  
 2. Se recorren todos los píxeles de la imagen.  
@@ -26,7 +43,7 @@ Al finalizar este proceso, cada posición en el arreglo contiene la cantidad de 
 <div align="center">
 
   <img src="https://github.com/Nobody-1321/Learn-Image-Processing/blob/master/src/img_data/wiki_img/histogram_fig_1.png" 
-       alt="Representación de una imagen en escala de grises " 
+       alt="Representación del histograma en escala de grises " 
        width="400px" height="400px">
 </div>
 
@@ -34,11 +51,11 @@ Al finalizar este proceso, cada posición en el arreglo contiene la cantidad de 
 #### Histograma Normalizado  
 Para obtener el **histograma normalizado**, cada valor del histograma se divide entre el número total de píxeles en la imagen:  
 
-\[
-h_n(i) = \frac{h(i)}{N}
-\]
+<div align="center">
+$\ [h_n(i) = \frac{h(i)}{N}]\$
+</div>
 
-donde \( N = \text{ancho} \times \text{alto} \) es el número total de píxeles.  
+donde $\ N = \text{ancho} \times \text{alto}\$ es el número total de píxeles.  
 
 <div align="center">
 
