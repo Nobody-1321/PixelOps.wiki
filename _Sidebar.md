@@ -9,3 +9,4 @@
 - [Que es una imagen?](Una_imagen.)
 - [escala de grises](Imagen_gris.)
 - [Histograma](Histograma_gris.)
+- [Equa Histograma](Equa_hist.)
